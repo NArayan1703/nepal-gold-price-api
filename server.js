@@ -3,7 +3,7 @@ const axios = require("axios");
 const cheerio = require("cheerio");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const PRIMARY_URL = "https://www.fngsgja.org.np/";
 const FALLBACK_API =
